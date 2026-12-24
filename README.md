@@ -118,9 +118,9 @@ Through this project, I learned:
 
 ## 👩‍💻 Author
 
-**Sanli Sahu**
+**Shalni**
 
-B.Tech – Computer Science (AI & ML)
+B.Tech – Computer Science 
 
 Interested in SQL, Database Management, Web Development, and Data Analytics.
 
