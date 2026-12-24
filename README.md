@@ -89,7 +89,11 @@ Follow these steps to execute the project:
 
 ## 📁 Project Structure
 
-
+Library-Management-System/
+│
+├── README.md
+│
+└── my_project.sql
 
 ## 🎓 Learning Outcomes
 
